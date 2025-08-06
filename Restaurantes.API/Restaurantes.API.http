@@ -1,0 +1,86 @@
+@Restaurantes.API_HostAddress = https://localhost:7274
+
+###
+GET {{Restaurantes.API_HostAddress}}/api/restaurantes
+
+GET {{Restaurantes.API_HostAddress}}/api/restaurantes
+
+###
+
+GET {{Restaurantes.API_HostAddress}}/api/restaurantes/1
+
+###
+
+GET {{Restaurantes.API_HostAddress}}/api/restaurantes/2
+
+###
+
+Delete {{Restaurantes.API_HostAddress}}/api/restaurantes/5
+
+###
+
+POST {{Restaurantes.API_HostAddress}}/api/restaurantes
+Content-Type: application/json
+
+{
+  "Name": "Spicy3 Meaaaw",
+  "Description": "A Cho2 cho meaaw",
+  "Category": "super1 meaaw",
+  "HasDelivery": false,
+  "ContactEmail": "Meraaaw12@gmail.com",
+  "ContactNumber": "448-488-4888",
+  "City": "Mea3awCity",
+  "Street": "Mea3awStreet",
+  "PostalCode": "48488"
+}
+
+###
+
+PATCH {{Restaurantes.API_HostAddress}}/api/restaurantes/4
+Content-Type: application/json
+
+{
+  "Name": "Spicy3 Meaaaw++",
+  "Description": "A Cho2 cho meaaw++",
+  "HasDelivery": false
+}
+
+###
+
+POST {{Restaurantes.API_HostAddress}}/api/restaurantes/1/dishes
+Content-Type: application/json
+
+{
+  "Name": "Meaaaw>>>>",
+  "Description": "cho>>>meaaw",
+  "Price": 2,
+  "KiloCalories": 2
+}
+
+###
+
+GET {{Restaurantes.API_HostAddress}}/api/restaurantes/71/dishes/555
+
+###
+
+DELETE {{Restaurantes.API_HostAddress}}/api/restaurantes/2/dishes
+
+###
+
+POST {{Restaurantes.API_HostAddress}}/register
+Content-Type: application/json
+{
+  "email": "Fayedlameen.1999@test.com",
+  "password": "Fay1999ed$"
+}
+
+###
+
+POST {{Restaurantes.API_HostAddress}}/login
+Content-Type: application/json
+{
+  "email": "Fayedlameen.1999@test.com",
+  "password": "Fay1999ed$"
+}
+
+###
